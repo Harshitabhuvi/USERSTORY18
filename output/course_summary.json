@@ -1,0 +1,37 @@
+{
+    "CR001": {
+        "course_name": "Python Programming",
+        "capacity": 40,
+        "filled_seats": 3,
+        "remaining_seats": 37,
+        "revenue": 15000.0
+    },
+    "CR002": {
+        "course_name": "Data Science",
+        "capacity": 25,
+        "filled_seats": 2,
+        "remaining_seats": 23,
+        "revenue": 24000.0
+    },
+    "CR003": {
+        "course_name": "Machine Learning",
+        "capacity": 20,
+        "filled_seats": 1,
+        "remaining_seats": 19,
+        "revenue": 15000.0
+    },
+    "CR004": {
+        "course_name": "SQL Basics",
+        "capacity": 50,
+        "filled_seats": 0,
+        "remaining_seats": 50,
+        "revenue": 0
+    },
+    "CR005": {
+        "course_name": "Cloud Computing",
+        "capacity": 15,
+        "filled_seats": 0,
+        "remaining_seats": 15,
+        "revenue": 0
+    }
+}
