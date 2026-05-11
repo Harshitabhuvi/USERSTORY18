@@ -229,7 +229,7 @@ You can later add:
 ✅ REST API using Flask/FastAPI  
 ✅ Advanced analytics  
 
----
+-----
 
 # 👨‍💻 Author
 
